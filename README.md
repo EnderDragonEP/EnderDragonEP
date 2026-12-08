@@ -1,4 +1,6 @@
-## Ello' :3
+## How's hanging? :3
+
+![Animation](.asset/Animation.webp)
 
 I'm Ender — professional noodle🍜 from Taiwan 🇹🇼<br>
 Working in firmware related field, coding and solving problems in my free time.
